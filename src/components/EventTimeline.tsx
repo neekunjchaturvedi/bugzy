@@ -5,7 +5,10 @@ interface EventTimelineProps {
   expanded?: boolean;
 }
 
-export function EventTimeline({ events, expanded = false }: EventTimelineProps) {
+export function EventTimeline({
+  events,
+  expanded = false,
+}: EventTimelineProps) {
   return (
     <div className="event-timeline">
       {events.map((event) => (

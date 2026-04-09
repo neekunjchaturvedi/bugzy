@@ -194,7 +194,7 @@ function App() {
             <span className="logo-icon">
               <GitPullRequestIcon />
             </span>
-            PR Review
+            Bugzy
           </h1>
           <div className="connection-status">
             <span
