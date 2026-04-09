@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   review:
-    name: AI Code Review
+    name: Bugzee Code Review
     runs-on: ubuntu-latest
 
     permissions:
