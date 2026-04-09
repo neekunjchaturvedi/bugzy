@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, useCallback } from "react";
 import type { PRReview, PREvent } from "../types";
+import { apiService } from "../services/api";
 
 const API_URL = import.meta.env.VITE_API_URL || "http://localhost:3001";
 
@@ -45,8 +46,8 @@ export function useSSE() {
                 review: event.data.review || r.review,
                 verdict: event.data.verdict || r.verdict,
               }
-            : r
-        )
+            : r,
+        ),
       );
     });
 
