@@ -1,4 +1,4 @@
-name: AI PR Review (Mistral)
+name: Bugzee PR Review (Mistral)
 
 on:
   pull_request:
